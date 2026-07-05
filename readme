@@ -1,0 +1,18 @@
+npm init 
+npm install express mongoose dotenv bcrypt
+npm install typescript ts-node-dev @types/node
+npx tsc --init
+
+
+
+ {
+"compilerOptions": {
+"target": "ES6", // version JS générée
+"module": "commonjs", // modules Node classiques
+"esModuleInterop": true, // permet import express from "express"
+"strict": true, // vérifications strictes TS
+"types": ["node"], // types Node
+"skipLibCheck": true, // ignore les vérifications inutiles
+"sourceMap": true // pour debugger plus facilement
+}
+}
